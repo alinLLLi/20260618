@@ -1,6 +1,6 @@
 <template>
   <v-app>
-    <v-app-bar color="primary">
+    <v-app-bar color="#843cfb">
       <v-container class="d-flex align-center">
         <v-app-bar-title>番茄鐘</v-app-bar-title>
         <v-btn prepend-icon="mdi-home" to="/">首頁</v-btn>
@@ -24,7 +24,7 @@
     </v-main>
 
     <v-footer app class="text-center justify-center" height="44">
-      <a href="https://www.flaticon.com/free-icons/pomodoro" title="pomodoro icons">Pomodoro icons created by Atif Arshad - Flaticon</a>
+      <a href="https://www.flaticon.com/free-icons/pomodoro" style="color: #b080ff;" title="pomodoro icons">Pomodoro icons created by Atif Arshad - Flaticon</a>
     </v-footer>
   </v-app>
 </template>
