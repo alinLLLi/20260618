@@ -76,7 +76,7 @@
 svg {
   width: 100px;
   margin: 10px;
-  filter: drop-shadow(0px 0px 3px yellow) drop-shadow(0px 0px 15px yellow);
+  filter: drop-shadow(0px 0px 3px yellow) drop-shadow(0px 0px 20px yellow);
 }
 path, circle {
   fill: transparent;
